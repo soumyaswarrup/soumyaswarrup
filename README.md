@@ -22,6 +22,15 @@ npx skills add soumyaswarrup/ship-or-sink
 
 **[FlowType](https://github.com/soumyaswarrup/FlowType)** types what you say into any app, and the speech recognition runs on your own computer. I use it on Windows. There are Mac and Linux versions too, but I don't own either, so [tell me](https://github.com/soumyaswarrup/FlowType/issues) if something breaks.
 
+### Your 2026
+
+<a href="https://travel-wrapped-red.vercel.app"><img src="assets/travel-wrapped.webp" width="49%" alt="Travel Wrapped: your 2026 yatra, wrapped"></a>
+<a href="https://dear-2026-studio.vercel.app"><img src="assets/dear-2026.webp" width="49%" alt="Dear 2026: your camera roll, in motion"></a>
+
+**[Travel Wrapped](https://travel-wrapped-red.vercel.app)** plays back every trip you took this year as a story, with a map video and share cards. No sign-up.
+
+**[Dear 2026](https://dear-2026-studio.vercel.app)** turns your photos and clips into a short film with music. Everything stays on your device.
+
 ### Games
 
 They run in the browser, no install.
@@ -43,6 +52,12 @@ Both inspired by CodeAnt AI, both fan-made.
 **[Bug Hunt](https://bug-hunt-codeant.vercel.app)** sends ants into any GitHub repo to find packages with known CVEs, then gives you a fix plan. There's also [Colony Wrapped](https://bug-hunt-codeant.vercel.app/profile/), which goes through your GitHub and tells you what kind of ant you are.
 
 **[Merge Rush](https://codeant-merge-rush.vercel.app)** is a game where you fly your pull request to production and try not to get flagged.
+
+### Newsletter
+
+<a href="https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/"><img src="assets/opensec-weekly.webp" width="49%" alt="OpenSec Weekly, my security newsletter"></a>
+
+**[OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/)** is where I write about what's happening in security. I run it on my own, and it's free on LinkedIn.
 
 ### Away from the laptop
 
