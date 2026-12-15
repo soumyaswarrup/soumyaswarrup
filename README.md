@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-Hi, I'm Soumya. I'm an Associate Product Specialist at WhizHack, where I write the proposals, compliance matrices and product docs that go with security products. I also write [OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/), my own security newsletter.
+Hi, I'm Soumya. I'm a Product Specialist at WhizHack, where I write the proposals, compliance matrices and product docs that go with security products. I also write [OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/), my own security newsletter.
 
 Most security material is boring, so I keep turning it into things you can play or run in a minute. All of these are free.
 
@@ -46,6 +46,6 @@ Both inspired by CodeAnt AI, both fan-made.
 
 ### Away from the laptop
 
-Usually in the mountains. I've trekked Triund, stood on top of Chandrashila and paraglided in Bir, and I write and perform Hinglish stand-up.
+Usually in the mountains. Mostly Himachal Pradesh, where I've trekked Triund and paraglided in Bir. I also write and perform Hinglish stand-up.
 
 [LinkedIn](https://www.linkedin.com/in/soumyaswarrup/) · [X](https://x.com/soumyaswarrup) · [Website](https://soumyaswarrup.github.io)
