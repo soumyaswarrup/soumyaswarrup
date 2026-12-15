@@ -1,15 +1,51 @@
-# 💫 About Me:
-- 👋 Hi, I’m Soumya Swarup<br>- 👀 I’m interested in Cyber Security and Bug Bounty<br>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Soumya Swarup Sahoo. Cybersecurity by day. Tools and games after.">
+</picture>
+</p>
 
+Hi, I'm Soumya. I'm an Associate Product Specialist at WhizHack, where I write the proposals, compliance matrices and product docs that go with security products. I also write [OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/), my own security newsletter.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Cyberholic12&theme=blueberry&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Cyberholic12&theme=blueberry&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Cyberholic12&theme=blueberry&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Most security material is boring, so I keep turning it into things you can play or run in a minute. All of these are free.
 
----
-[![](https://visitcount.itsvg.in/api?id=Cyberholic12&icon=0&color=0)](https://visitcount.itsvg.in)
+### Tools
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://github.com/soumyaswarrup/ship-or-sink"><img src="assets/ship-or-sink.webp" width="49%" alt="Ship or Sink scorecard showing a SINK verdict"></a>
+<a href="https://github.com/soumyaswarrup/FlowType"><img src="assets/flowtype.webp" width="49%" alt="FlowType: hold a key, talk, it types"></a>
+
+**[Ship or Sink](https://github.com/soumyaswarrup/ship-or-sink)** checks an AI-built app before you launch it. Ask your coding agent "ship or sink?" and it looks for leaked keys, open Supabase tables and AI endpoints anyone can run up a bill on.
+
+```bash
+npx skills add soumyaswarrup/ship-or-sink
+```
+
+**[FlowType](https://github.com/soumyaswarrup/FlowType)** types what you say into any app, and the speech recognition runs on your own computer. I use it on Windows. There are Mac and Linux versions too, but I don't own either, so [tell me](https://github.com/soumyaswarrup/FlowType/issues) if something breaks.
+
+### Games
+
+They run in the browser, no install.
+
+<a href="https://decoy-dash.vercel.app"><img src="assets/decoy-dash.webp" width="49%" alt="Decoy Dash"></a>
+<a href="https://whizhack-shootout.vercel.app"><img src="assets/shootout.webp" width="49%" alt="WhizHack Shootout"></a>
+
+**[Decoy Dash](https://decoy-dash.vercel.app)**: you're a rogue bot inside a power plant's network, and every easy way in is a trap.
+
+**[WhizHack Shootout](https://whizhack-shootout.vercel.app)**: make a finger gun at your webcam and shoot the intruders. Don't hit the real PLCs.
+
+### Ants
+
+Both inspired by CodeAnt AI, both fan-made.
+
+<a href="https://bug-hunt-codeant.vercel.app"><img src="assets/bug-hunt.webp" width="49%" alt="Bug Hunt: ants crawling through tunnels under a repo"></a>
+<a href="https://codeant-merge-rush.vercel.app"><img src="assets/merge-rush.webp" width="49%" alt="Merge Rush"></a>
+
+**[Bug Hunt](https://bug-hunt-codeant.vercel.app)** sends ants into any GitHub repo to find packages with known CVEs, then gives you a fix plan. There's also [Colony Wrapped](https://bug-hunt-codeant.vercel.app/profile/), which goes through your GitHub and tells you what kind of ant you are.
+
+**[Merge Rush](https://codeant-merge-rush.vercel.app)** is a game where you fly your pull request to production and try not to get flagged.
+
+### Away from the laptop
+
+Usually in the mountains. I've trekked Triund, stood on top of Chandrashila and paraglided in Bir, and I write and perform Hinglish stand-up.
+
+[LinkedIn](https://www.linkedin.com/in/soumyaswarrup/) · [X](https://x.com/soumyaswarrup) · [Website](https://soumyaswarrup.github.io)
