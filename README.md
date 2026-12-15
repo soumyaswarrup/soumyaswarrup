@@ -9,7 +9,14 @@ Hi, I'm Soumya. I'm a Product Specialist at WhizHack, where I write the proposal
 
 Most security material is boring, so I keep turning it into things you can play or run in a minute. All of these are free.
 
-### Tools
+### Tools and a newsletter
+
+<a href="https://www.infosectools.site"><img src="assets/infosec-tools.webp" width="49%" alt="InfoSec Tools: paste anything suspicious"></a>
+<a href="https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/"><img src="assets/opensec-weekly.webp" width="49%" alt="OpenSec Weekly, my security newsletter"></a>
+
+**[InfoSec Tools](https://www.infosectools.site)** has more than 1,200 free security tools for SOC analysts, pentesters, GRC teams and students. They run in your browser, so what you paste stays with you.
+
+**[OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/)** is where I write about what's happening in security. I run it on my own, and it's free on LinkedIn.
 
 <a href="https://github.com/soumyaswarrup/ship-or-sink"><img src="assets/ship-or-sink.webp" width="49%" alt="Ship or Sink scorecard showing a SINK verdict"></a>
 <a href="https://github.com/soumyaswarrup/FlowType"><img src="assets/flowtype.webp" width="49%" alt="FlowType: hold a key, talk, it types"></a>
@@ -22,6 +29,13 @@ npx skills add soumyaswarrup/ship-or-sink
 
 **[FlowType](https://github.com/soumyaswarrup/FlowType)** types what you say into any app, and the speech recognition runs on your own computer. I use it on Windows. There are Mac and Linux versions too, but I don't own either, so [tell me](https://github.com/soumyaswarrup/FlowType/issues) if something breaks.
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bir-dark.svg">
+  <img src="assets/bir-light.svg" width="100%" alt="Paragliders over the green valley at Bir">
+</picture>
+</p>
+
 ### Your 2026
 
 <a href="https://travel-wrapped-red.vercel.app"><img src="assets/travel-wrapped.webp" width="49%" alt="Travel Wrapped: your 2026 yatra, wrapped"></a>
@@ -30,6 +44,13 @@ npx skills add soumyaswarrup/ship-or-sink
 **[Travel Wrapped](https://travel-wrapped-red.vercel.app)** plays back every trip you took this year as a story, with a map video and share cards. No sign-up.
 
 **[Dear 2026](https://dear-2026-studio.vercel.app)** turns your photos and clips into a short film with music. Everything stays on your device.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/road-dark.svg">
+  <img src="assets/road-light.svg" width="100%" alt="A winding mountain road under a string of prayer flags">
+</picture>
+</p>
 
 ### Games
 
@@ -53,11 +74,12 @@ Both inspired by CodeAnt AI, both fan-made.
 
 **[Merge Rush](https://codeant-merge-rush.vercel.app)** is a game where you fly your pull request to production and try not to get flagged.
 
-### Newsletter
-
-<a href="https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/"><img src="assets/opensec-weekly.webp" width="49%" alt="OpenSec Weekly, my security newsletter"></a>
-
-**[OpenSec Weekly](https://www.linkedin.com/newsletters/opensec-weekly-7224090788576555011/)** is where I write about what's happening in security. I run it on my own, and it's free on LinkedIn.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/triund-dark.svg">
+  <img src="assets/triund-light.svg" width="100%" alt="Tents and a campfire under the snow peaks at Triund">
+</picture>
+</p>
 
 ### Away from the laptop
 
